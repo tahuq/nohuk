@@ -1,0 +1,4 @@
+[project]
+name = "nohuk"
+version = "0.1.0"
+description = "Xmp conflict checks for image metadata (python, single file, no dependencies)"
